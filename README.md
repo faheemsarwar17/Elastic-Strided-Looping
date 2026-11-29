@@ -1,6 +1,6 @@
 # Elastic Strided Looping: Router-Free Anytime Inference and the Elasticity Tax in Recurrent-Depth Transformers
 
-[![Paper #2 DOI](https://img.shields.io/badge/Zenodo-Paper%20%232%20DOI%2010.5281%2Fzenodo.XXXXXXX-blue)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![Paper #2 DOI](https://img.shields.io/badge/Zenodo-Paper%20%232%20DOI%10.5281/zenodo.24650042-blue)](https://doi.org10.5281/zenodo.24650042)
 [![Paper #1 DOI](https://img.shields.io/badge/Zenodo-Paper%20%231%20DOI%2010.5281%2Fzenodo.24637768-informational)](https://doi.org/10.5281/zenodo.24637768)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c.svg)](https://pytorch.org/)
