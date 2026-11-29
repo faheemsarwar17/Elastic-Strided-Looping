@@ -48,14 +48,3 @@ Static looped Transformers are brittle at deployment: a model trained at one fix
 
 ---
 
-## Repository Structure
-
-```text
-.
-├── experiments/
-│   ├── elastic_pointer_chasing.py      # 3-seed 4x3 cross-budget pointer chasing
-│   ├── elastic_tinystories_lm.py       # 4x3 cross-budget TinyStories LM (A100)
-│   └── elastic_sln_ablation.py         # Switchable LayerNorm & 2-budget pruning ablation
-├── paper/
-│   └── main.tex                        # IEEEtran LaTeX manuscript source
-└── README.md
